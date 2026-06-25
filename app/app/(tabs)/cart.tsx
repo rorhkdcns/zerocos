@@ -16,7 +16,7 @@ import { useCartStore } from '../../store/cart';
 import { supabase } from '../../lib/supabase';
 import { sendOrderPushNotification } from '../../lib/push';
 
-const OFFICE_PHONE = '010-0000-0000'; // 형 전화번호로 교체
+const OFFICE_PHONE = '010-7522-0792';
 
 function generateOrderNumber() {
   const now = new Date();
