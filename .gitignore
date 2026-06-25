@@ -1,0 +1,21 @@
+# Node
+node_modules/
+.npm
+
+# Next.js
+dashboard/.next/
+dashboard/out/
+dashboard/.env.local
+
+# Expo
+app/.expo/
+app/dist/
+app/.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
